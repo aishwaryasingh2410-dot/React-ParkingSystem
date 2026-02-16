@@ -1,0 +1,98 @@
+.btn {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.vertical-rectangle-button {
+  width: 80px;
+  height: 120px;
+  border-radius: 10px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.vertical-rectangle-button:hover {
+  background-color: #0062cc;
+}
+
+.successful-payment-card-wrapper {
+  /* display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px; */
+  padding-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  margin-top: 50px;
+}
+
+.successful-payment-card {
+  max-width: 400px;
+  width: 100%;
+}
+
+.successful-payment-card-top-space {
+  margin-top: 50px;
+  padding-top: 50px;
+}
+
+.success-payment-update-dashbord-header-btn {
+  padding: 0.8em;
+  padding-left: 2em;
+  padding-right: 2em;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-transform: uppercase;
+  border: 1px solid #9a9a9a;
+  background-color: #353535;
+  display: flex;
+  justify-content: center;
+}
+
+.success-payment-update-dashbord-header-btn:hover {
+  color: #ffffff;
+  border: 1px solid #fff200;
+  background-color: #ffb700;
+}
+
+.center-button {
+  display: flex;
+  justify-content: center;
+}
+
+.gradient-custom {
+  /* fallback for old browsers */
+  background: #f6d365;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(
+    to right bottom,
+    rgba(246, 211, 101, 1),
+    rgba(253, 160, 133, 1)
+  );
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(
+    to right bottom,
+    rgba(246, 211, 101, 1),
+    rgba(253, 160, 133, 1)
+  );
+}

@@ -1,0 +1,71 @@
+.card-list {
+  width: 85vw;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 20px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f0f0;
+  border: 1px solid grey;
+  border-radius: 5px;
+  padding: 25px;
+  cursor: pointer;
+  -moz-osx-font-smoothing: grayscale;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  transition: transform 0.25s ease-out;
+}
+
+.card-container:hover {
+  transform: scale(1.05);
+}
+
+.card-image {
+  width: 250px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.card-update-dashbord-header-btn {
+  padding: 0.8em;
+  padding-left: 2em;
+  padding-right: 2em;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-transform: uppercase;
+  border: 1px solid #9a9a9a;
+  background-color: #353535;
+}
+
+.card-update-dashbord-header-btn:hover {
+  color: #ffffff;
+  border: 1px solid #fff200;
+  background-color: #ffb700;
+}
+
+.card-delete-dashbord-header-btn {
+  padding: 0.8em;
+  padding-left: 2em;
+  padding-right: 2em;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-transform: uppercase;
+  border: 1px solid #9a9a9a;
+  background-color: #353535;
+}
+
+.card-delete-dashbord-header-btn:hover {
+  color: #ffffff;
+  border: 1px solid #ff2600;
+  background-color: #ff0000;
+}

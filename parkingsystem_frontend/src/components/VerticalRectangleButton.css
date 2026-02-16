@@ -1,0 +1,39 @@
+.vertical-rectangle-button {
+  width: 80px;
+  height: 120px;
+  border-radius: 10px;
+  background-color: #ffe600;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.vertical-rectangle-button:hover {
+  background-color: #2bff00;
+}
+
+.vertical-rectangle-button-selected {
+  width: 80px;
+  height: 120px;
+  border-radius: 10px;
+  background-color: #2cff02;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
